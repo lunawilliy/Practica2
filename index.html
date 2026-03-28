@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Potosí Turístico | Práctica 2 - INF560</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <nav class="nav-container">
+            <div class="logo">Potosí<span>Patrimonio</span></div>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#atractivos">Atractivos</a></li>
+                <li><a href="#galeria">Galería</a></li>
+                <li><a href="#info">Información</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+            <button class="menu-toggle" id="mobile-menu">
+                <span></span><span></span><span></span>
+            </button>
+        </nav>
+    </header>
+
+    <main>
+        <section id="inicio" class="hero">
+            <div class="hero-content">
+                <h1>Potosí: Historia Viva</h1>
+                <p>Explora la ciudad que hizo latir el corazón del mundo.</p>
+                <a href="#atractivos" class="cta-button">Empezar Recorrido</a>
+            </div>
+        </section>
+
+        <section id="atractivos" class="atractivos-section">
+            <h2 class="section-title">Destinos Imperdibles</h2>
+            <div class="container-grid">
+                <article class="card">
+                    <img src="https://scontent.flpb1-2.fna.fbcdn.net/v/t39.30808-6/656740108_122237617664142713_3343330414537785003_n.jpg?_nc_cat=108&ccb=1-7&_nc_sid=dd6889&_nc_ohc=Jo1uhTAzTz4Q7kNvwEoa3Ny&_nc_oc=AdpGlceaB1pZT7hP5aG2eoqNO0kP_gS_92nh18NK0QHO-Ea2tJ_u_-j7iCiJ0gmy3hPIs9j3i7Rbgdv7Tn512Rp9&_nc_zt=23&_nc_ht=scontent.flpb1-2.fna&_nc_gid=kaeZUz0UhBxoalTsAuQONw&_nc_ss=7a32e&oh=00_AfxCOTC9oSBiHpGrpaMIEd8GOYlCf29AekTholyZ3sEUwQ&oe=69CCDAA2" alt="Casa Nacional de la Moneda">
+                    <div class="card-body">
+                        <h3>Casa de la Moneda</h3>
+                        <p>Patrimonio histórico colonial y símbolo de la minería potosina.</p>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <img src="https://scontent.flpb1-1.fna.fbcdn.net/v/t39.30808-6/659231505_122237618312142713_3976158479521152678_n.jpg?_nc_cat=101&ccb=1-7&_nc_sid=dd6889&_nc_ohc=gnf8bXXKA8EQ7kNvwHAwvTi&_nc_oc=Adpu-a9TvfD1F8J-Y8hgycuohqJ6LNpzMKi3B57ouNn3kG0ctZ8eOVsILvEq-KSyIwlUIqxKga9xrne16AKyB30E&_nc_zt=23&_nc_ht=scontent.flpb1-1.fna&_nc_gid=XxrY0rlmbPouZScXohyQCA&_nc_ss=7a32e&oh=00_AfyofUednlnWU8Fcpkahcrt3nz-B3s2nPy0XoA7SR5gB5g&oe=69CCF830" alt="Cerro Rico de Potosí">
+                    <div class="card-body">
+                        <h3>Cerro Rico</h3>
+                        <p>Mina histórica y símbolo identitario de la ciudad.</p>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <img src="https://scontent.flpb1-2.fna.fbcdn.net/v/t39.30808-6/657976148_122237617670142713_3268268261409062582_n.jpg?_nc_cat=107&ccb=1-7&_nc_sid=dd6889&_nc_ohc=X7_0JFghGbEQ7kNvwEYTl57&_nc_oc=AdolBOT7nIx_bob33NQOTDT3Wmsw32vIQwmu56MlcjVuD6hZN0PhALrRZzF4Zbdo-YXJZyilX8Kx1a64iAxBP3vA&_nc_zt=23&_nc_ht=scontent.flpb1-2.fna&_nc_gid=dLaQ64beIDs0s5nMCw1t3w&_nc_ss=7a32e&oh=00_AfyoS6uAhPL3JUML0b7im03jmwpfoGuwXxB4ZTUJxIJPFA&oe=69CCFB23" alt="Salar de Uyuni">
+                    <div class="card-body">
+                        <h3>Salar de Uyuni</h3>
+                        <p>El salar más extenso del mundo, un destino de clase mundial.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="galeria" class="gallery-section">
+            <h2 class="section-title">Galería de Imágenes</h2>
+            <div class="gallery-grid" id="gallery-js">
+                <div class="gallery-item"><img src="https://scontent.flpb1-1.fna.fbcdn.net/v/t39.30808-6/657049885_122237432042142713_8383913731925289008_n.jpg?_nc_cat=106&ccb=1-7&_nc_sid=dd6889&_nc_ohc=3OuHD32dmYsQ7kNvwEWJz8D&_nc_oc=Adq6NOoTp2EsGKEiXBFfEj1IzshZed28io40Qtm4HQA_4D14X5AV5YYMcxlkz_CzR_RwN5QLHK_QxLXxNceGG3XO&_nc_zt=23&_nc_ht=scontent.flpb1-1.fna&_nc_gid=EKeYeSXYYW-s4RHpu_UZ1Q&_nc_ss=7a32e&oh=00_AfyrqMMYyn2QWftspfYTQGFiAA34zIA3hdB-K05ynWjq2g&oe=69CCD735" alt="Potosí 1"></div>
+                <div class="gallery-item"><img src="https://scontent.flpb1-2.fna.fbcdn.net/v/t39.30808-6/657362468_122237431982142713_5924377043580281192_n.jpg?_nc_cat=108&ccb=1-7&_nc_sid=dd6889&_nc_ohc=hwHjSL3rBwgQ7kNvwHy3dAB&_nc_oc=AdpsHZIDixKmlyvdOzCEY9O_tD9Ufe3-zkstXOXwn2GChIN_sPI-vVyjroGhYajIbH6jNidmuHu-s9uoebqKJquy&_nc_zt=23&_nc_ht=scontent.flpb1-2.fna&_nc_gid=ogg5Hz_hXu2uyR2yw_RY-Q&_nc_ss=7a32e&oh=00_AfzmugGtxuw5wC-jvgblkv0s05r-UInR72tHtuFpI3KBZQ&oe=69CCE582" alt="Potosí 2"></div>
+                <div class="gallery-item"><img src="https://scontent.flpb1-1.fna.fbcdn.net/v/t39.30808-6/657063222_122237431964142713_1043944344770259135_n.jpg?_nc_cat=101&ccb=1-7&_nc_sid=dd6889&_nc_ohc=CxWd0CCsNrgQ7kNvwEPGRBz&_nc_oc=AdoQ7c1dIqR-fx12LED0N1IUEi090cspuVfMRie5E7-zj-bn4HLYQlq4e3YXefR_VNXgVrXA_xnClB-VDaiflu_a&_nc_zt=23&_nc_ht=scontent.flpb1-1.fna&_nc_gid=pslTMlniBdZ9WPWbsSe-xQ&_nc_ss=7a32e&oh=00_Afx_E1fNfztaKXyusYf_S4cKHV97hYHliwKWGz3SWwPFVw&oe=69CCFCDE" alt="Potosí 3"></div>
+                <div class="gallery-item"><img src="https://scontent.flpb1-2.fna.fbcdn.net/v/t39.30808-6/657075263_122237620040142713_6129064678958720948_n.jpg?_nc_cat=108&ccb=1-7&_nc_sid=dd6889&_nc_ohc=TOweQMOnM80Q7kNvwHmIWr_&_nc_oc=AdqVVE5CQN_IPpBo59wLJir90wKar7pJDu76zcCBgd1_R5n74SIugx9Ta0MD0ksnWl7mp4fbVLoNJ1ytstOaSXjz&_nc_zt=23&_nc_ht=scontent.flpb1-2.fna&_nc_gid=x06YzYJ0J0aCVfjpKLnsmw&_nc_ss=7a32e&oh=00_AfyPMiviIXhIrjIDLwQ_sqbJSI26DxAqp8_ty3S7z-34cA&oe=69CD00B8" alt="Potosí 4"></div>
+                <div class="gallery-item"><img src="https://scontent.flpb1-1.fna.fbcdn.net/v/t39.30808-6/659043480_122237620034142713_8292174078464423214_n.jpg?_nc_cat=101&ccb=1-7&_nc_sid=dd6889&_nc_ohc=ZFDv3PB6yysQ7kNvwFzfMD-&_nc_oc=AdpiEvdbCsyhE8KD0xF1BmXpwZRLMxqAmfT3E1n4CcH0zj9dvC8z42_VULoUc1zcqS1V_pl1MJlgI0QPbHLEraZh&_nc_zt=23&_nc_ht=scontent.flpb1-1.fna&_nc_gid=tKcJ3iwyLHOPvpSg45_Ktg&_nc_ss=7a32e&oh=00_AfxyAOnCtMSfAWK1uRQmv1KiC1iNhGA81uWAXAcsqBKEcQ&oe=69CCFA24" alt="Potosí 5"></div>
+                <div class="gallery-item"><img src="https://scontent.flpb1-1.fna.fbcdn.net/v/t39.30808-6/657084746_122237620106142713_4167370021446154814_n.jpg?_nc_cat=106&ccb=1-7&_nc_sid=dd6889&_nc_ohc=KVoLqALSdP8Q7kNvwFBAZyI&_nc_oc=Adp2PS-Z7X6YOl1ZJUx0KjDebmoqbV9v44RmgDikWirgHWx64eX1guGa98d2jwsJ36kUn5haoSlSFBLukQU9QvUn&_nc_zt=23&_nc_ht=scontent.flpb1-1.fna&_nc_gid=8VkXxxR5MUjPYRU0pAbzxA&_nc_ss=7a32e&oh=00_AfzJ7dC5P4uMe8lJgyxJOHFqHr2jfaDmG6BB-df5Nwo4pQ&oe=69CD00E4" alt="Potosí 6"></div>
+                <div class="gallery-item"><img src="https://scontent.flpb1-2.fna.fbcdn.net/v/t39.30808-6/658316749_122237620094142713_5386309696567584661_n.jpg?_nc_cat=111&ccb=1-7&_nc_sid=dd6889&_nc_ohc=AktHb84zvvIQ7kNvwEuviUk&_nc_oc=Adrdzysk-edon8ihQJUQ3dCmlTmd4bATSKoqekCuItiSONahbK4EkAmdycMNfVrLfHJ3iY2IAwSra3NWZ33NMiLb&_nc_zt=23&_nc_ht=scontent.flpb1-2.fna&_nc_gid=DEMc2E8a2T_65HrvLu0XPA&_nc_ss=7a32e&oh=00_Afx_NkELUNHqmxXugT37MbF4znm0eGxj4M3JiOVOJs5F4Q&oe=69CCFB62" alt="Potosí 7"></div>
+                <div class="gallery-item"><img src="https://scontent.flpb1-2.fna.fbcdn.net/v/t39.30808-6/658871149_122237621012142713_483357857359795540_n.jpg?_nc_cat=103&ccb=1-7&_nc_sid=dd6889&_nc_ohc=M7gNKM2F00IQ7kNvwGFHpKJ&_nc_oc=Ado9kIgt_f73J5knUoHGmO6UroFyi0jpnrZLmOLWYwZsHl17LxAE7Ccx4WVtFBa-_YOFEFypw2jIlSYATdudUSHO&_nc_zt=23&_nc_ht=scontent.flpb1-2.fna&_nc_gid=ur5dsqcx3rPp-ghppPIqUg&_nc_ss=7a32e&oh=00_AfyNx9FDlp94sYKYY1wXQMEPw8fH6WW8FI4gtAoz-NP6zQ&oe=69CCFAEC" alt="Potosí 8"></div>
+                <div class="gallery-item"><img src="https://scontent.flpb1-1.fna.fbcdn.net/v/t39.30808-6/657683352_122237620478142713_4915846270202804852_n.jpg?_nc_cat=101&ccb=1-7&_nc_sid=dd6889&_nc_ohc=yfC4xDVHkJcQ7kNvwFcYGWB&_nc_oc=AdqdUogf_UDDr99OEEGqK_7orpaD_3d7N3N5Br3nyo8mJzkN7pkY6WOJhnagZql_hGavNv4M25JEJdbrsU23DDkS&_nc_zt=23&_nc_ht=scontent.flpb1-1.fna&_nc_gid=ec0br8Ty9Cactx0LszzpHg&_nc_ss=7a32e&oh=00_Afwi1hIVrmD58M_DzNJ47UlQSPW_-CzjrxFuv8pldi84Og&oe=69CD0C5D" alt="Potosí 9"></div>
+                <div class="gallery-item"><img src="https://scontent.flpb1-1.fna.fbcdn.net/v/t39.30808-6/657948019_122237620472142713_8647137835826880914_n.jpg?_nc_cat=104&ccb=1-7&_nc_sid=dd6889&_nc_ohc=CBWc6cSK0CYQ7kNvwFv6A-8&_nc_oc=AdrQ4URGpNE9C550wMkECPYje--bhLGkROxwP4cjwvjOoTccQe72M-1vuenKMiUi75QdN_wbFEYQJGAuDazYvb6i&_nc_zt=23&_nc_ht=scontent.flpb1-1.fna&_nc_gid=WW1ZYQ-ZQPWYL9hJ2nRwYA&_nc_ss=7a32e&oh=00_AfwwS_rDdJIg8TC1UsfTmNZVTryZf8XKttP26EeeNdiHEg&oe=69CCE6E0" alt="Potosí 10"></div>
+                <div class="gallery-item"><img src="https://scontent.flpb1-1.fna.fbcdn.net/v/t39.30808-6/658013999_122237620466142713_7369019114598726220_n.jpg?_nc_cat=102&ccb=1-7&_nc_sid=dd6889&_nc_ohc=JP2u4Htv-4QQ7kNvwF1oqyB&_nc_oc=AdrYmdVLTAWUPN5IVpG1pWTOQgMpjG97LHUxxqox2EFJnb-UenHeKZbvMbuMJDpG9Ly0Ac5owoenJdq5GvjwIOWP&_nc_zt=23&_nc_ht=scontent.flpb1-1.fna&_nc_gid=FbqcL6duJVEGlzxRmATUmg&_nc_ss=7a32e&oh=00_AfzcKkPZ1W1pq-hjcWWj3Xjxn2K02Lh2sQp35sW6rQEcKw&oe=69CCD5D8" alt="Potosí 11"></div>
+                <div class="gallery-item"><img src="https://scontent.flpb1-2.fna.fbcdn.net/v/t39.30808-6/657778271_122237620826142713_7106351774678853913_n.jpg?_nc_cat=108&ccb=1-7&_nc_sid=dd6889&_nc_ohc=J3KdSOLq_rwQ7kNvwG0jkH2&_nc_oc=AdpknOELZYuMrg1MVR8VvBg6RR_woCAPs6PtkqAhQ-liUrTcYS8uYmWbGzCgne8m_HaEAr6HwFGxK9sQ3sKvbNIR&_nc_zt=23&_nc_ht=scontent.flpb1-2.fna&_nc_gid=83eiCh1WPpPFq2YVm24l7A&_nc_ss=7a32e&oh=00_AfxDWbD26EbaEFlukk93nr8tVVYk5uSfL_Kf8OJoArGf-Q&oe=69CCFED6" alt="Potosí 12"></div>
+            </div>
+        </section>
+
+        <section id="info" class="info-section">
+            <div class="info-layout">
+                <aside class="info-sidebar">
+                    <h3>Datos Rápidos</h3>
+                    <ul>
+                        <li><strong>Fundación:</strong> 1545</li>
+                        <li><strong>Altitud:</strong> 4,067 msnm</li>
+                        <li><strong>Clima:</strong> Frío alpino</li>
+                    </ul>
+                </aside>
+                <article class="info-content">
+                    <h2>¿Cómo llegar?</h2>
+                    <p>Ubicado al sudoeste de Bolivia, puedes llegar vía terrestre desde Sucre o Uyuni.</p>
+                    <div class="video-container">
+                        <iframe 
+                            src="https://www.youtube.com/embed/_6azJ986RhY" 
+                            width="100%" height="400" frameborder="0" allowfullscreen>
+                        </iframe>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="contacto" class="contact-section">
+            <h2 class="section-title">Contáctanos</h2>
+            <form class="contact-form" method="POST">
+                <input type="text" name="name" placeholder="Tu Nombre" required>
+                <input type="email" name="email" placeholder="Tu Correo" required>
+                <textarea name="message" rows="4" placeholder="Tu consulta" required></textarea>
+                <button type="submit" class="cta-button">Enviar Mensaje</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <p>&copy; 26/03/2026 William Luna Marca :p - Ingeniería Informática</p>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
